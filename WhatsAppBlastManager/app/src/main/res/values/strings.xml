@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WA Blast Manager</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="contacts">Kontak</string>
+    <string name="messages">Pesan</string>
+    <string name="settings">Pengaturan</string>
+    <string name="start_blast">Mulai Blast</string>
+    <string name="stop_blast">Hentikan</string>
+    <string name="import_contacts">Import Kontak</string>
+    <string name="select_all">Pilih Semua</string>
+    <string name="deselect_all">Hapus Pilihan</string>
+    <string name="total_contacts">Total Kontak</string>
+    <string name="selected_contacts">Kontak Dipilih</string>
+    <string name="message_template">Template Pesan</string>
+    <string name="ai_timing">AI Smart Timing</string>
+    <string name="safety_check">Safety Check</string>
+    <string name="sending_progress">Progress Pengiriman</string>
+    <string name="permission_required">Izin Diperlukan</string>
+    <string name="grant_permission">Berikan Izin</string>
+</resources>
